@@ -580,12 +580,5 @@ class Developer(Employee):
 
 # 👨‍💻 Author
 
-**Employee Details / Employee Management System**
+Rajeshvari Rathod
 
-A Python project created to demonstrate Object-Oriented Programming concepts and basic employee management.
-
----
-
-# 📜 License
-
-This project is created for educational and learning purposes.
